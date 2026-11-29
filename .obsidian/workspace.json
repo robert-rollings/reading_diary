@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "diary/entries/2026/The Demon Star.md",
+                "file": "diary/entries/2026/The Terror.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Demon Star"
+              "title": "The Terror"
             }
           }
         ]
@@ -199,8 +199,10 @@
   },
   "active": "ce6ba6e8e0d32802",
   "lastOpenFiles": [
-    "diary/templates/entry.md",
     "diary/entries/2026/The Demon Star.md",
+    "diary/entries/2026/The Terror.md",
+    "diary/authors/Jesse Aragon.md",
+    "diary/templates/entry.md",
     "diary/entries/2026/The Naked God.md",
     "diary/series_overview.md",
     "diary/entries/2026/The Neutronium Alchemist.md",
@@ -223,8 +225,6 @@
     "diary/entries/2026/Civilizations.md",
     "diary/entries/2026/James.md",
     "diary/series/The Imperial Radch.md",
-    "diary/entries/2026/Adventures of Huckleberry Finn.md",
-    "diary/series/Firefall.md",
     "diary/series",
     "diary/authors",
     "scripts/_link_entries.py",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "entryCount": 141,
+    "entryCount": 142,
     "years": [
       2024,
       2025,
@@ -2126,7 +2126,9 @@
       "path": "entries/2026/The Demon Star.md",
       "year": 2026,
       "month": 11,
+      "rating": 4,
       "started": "2026-11-26",
+      "finished": "2026-11-28",
       "tags": [
         "scifi",
         "fantasy",
@@ -2148,6 +2150,15 @@
       "tags": [
         "scifi"
       ]
+    },
+    {
+      "id": "2026/The Terror",
+      "title": "The Terror",
+      "author": "Dan Simmons",
+      "path": "entries/2026/The Terror.md",
+      "year": 2026,
+      "month": 11,
+      "started": "2026-11-29"
     }
   ]
 }
