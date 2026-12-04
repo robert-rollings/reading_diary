@@ -12,4 +12,7 @@ started: <% tp.date.now("YYYY-MM-DD") %>
 finished: 
 tags: []
 ---
+<%*
+await tp.file.move(`diary/entries/${tp.date.now("YYYY")}/${tp.file.title}`);
+%>
 

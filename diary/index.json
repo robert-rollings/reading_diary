@@ -1,6 +1,6 @@
 {
   "meta": {
-    "entryCount": 142,
+    "entryCount": 143,
     "years": [
       2024,
       2025,
@@ -2159,6 +2159,20 @@
       "year": 2026,
       "month": 11,
       "started": "2026-11-29"
+    },
+    {
+      "id": "2026/The Book of Chuck",
+      "title": "The Book of Chuck",
+      "author": "Latoya Watkins",
+      "path": "entries/2026/The Book of Chuck.md",
+      "year": 2026,
+      "month": 12,
+      "started": "2026-12-04",
+      "tags": [
+        "literary_fiction",
+        "historical_fiction",
+        "bookclub"
+      ]
     }
   ]
 }
