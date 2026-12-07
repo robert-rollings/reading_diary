@@ -2158,7 +2158,13 @@
       "path": "entries/2026/The Terror.md",
       "year": 2026,
       "month": 11,
-      "started": "2026-11-29"
+      "rating": 4,
+      "started": "2026-11-29",
+      "finished": "2026-12-07",
+      "tags": [
+        "historical_fiction",
+        "horror"
+      ]
     },
     {
       "id": "2026/The Book of Chuck",
