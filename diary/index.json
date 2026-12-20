@@ -1,6 +1,6 @@
 {
   "meta": {
-    "entryCount": 143,
+    "entryCount": 144,
     "years": [
       2024,
       2025,
@@ -2164,6 +2164,22 @@
       "tags": [
         "historical_fiction",
         "horror"
+      ]
+    },
+    {
+      "id": "2026/Platform Decay",
+      "title": "Platform Decay",
+      "author": "Martha Wells",
+      "path": "entries/2026/Platform Decay.md",
+      "year": 2026,
+      "month": 12,
+      "series": "The Murderbot Diaries",
+      "seriesNumber": 8,
+      "rating": 2,
+      "started": "2026-12-04",
+      "finished": "2026-12-17",
+      "tags": [
+        "scifi"
       ]
     },
     {
