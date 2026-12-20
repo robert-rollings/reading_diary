@@ -1,6 +1,6 @@
 {
   "meta": {
-    "entryCount": 144,
+    "entryCount": 145,
     "years": [
       2024,
       2025,
@@ -2196,6 +2196,20 @@
         "literary_fiction",
         "historical_fiction",
         "bookclub"
+      ]
+    },
+    {
+      "id": "2026/The King of Thorns",
+      "title": "The King of Thorns",
+      "author": "Mark Lawrence",
+      "path": "entries/2026/The King of Thorns.md",
+      "year": 2026,
+      "month": 12,
+      "series": "The Broken Empire",
+      "seriesNumber": 2,
+      "started": "2026-12-20",
+      "tags": [
+        "fantasy"
       ]
     }
   ]

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "diary/entries/2026/Platform Decay.md",
+                "file": "diary/entries/2026/The King of Thorns.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Platform Decay"
+              "title": "The King of Thorns"
             }
           }
         ]
@@ -199,8 +199,9 @@
   },
   "active": "c7fc10d9f8c37cbe",
   "lastOpenFiles": [
-    "diary/entries/2026/The Book of Chuck.md",
     "diary/entries/2026/Platform Decay.md",
+    "diary/entries/2026/The King of Thorns.md",
+    "diary/entries/2026/The Book of Chuck.md",
     "diary/entries/2026/The Terror.md",
     "diary/series/Hyperion Cantos.md",
     "diary/authors/Latoya Watkins.md",
@@ -224,7 +225,6 @@
     "diary/authors/Steven Erikson.md",
     "diary/authors/Ann Leckie.md",
     "diary/authors/Kazuo Ishiguro.md",
-    "diary/entries/2026/The Midnight Library.md",
     "diary/series",
     "diary/authors",
     "scripts/_link_entries.py",
