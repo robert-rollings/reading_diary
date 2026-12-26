@@ -8,7 +8,7 @@ series_number: 2
 parent_series:
 parent_series_number:
 rating:
-started: 2026-12-20
+started: 2026-12-23
 finished:
 tags:
   - fantasy
