@@ -115,8 +115,8 @@
       "month": 1,
       "rating": 5,
       "tags": [
-        "classic",
-        "literary_fiction"
+        "literary_fiction/coming_of_age",
+        "classic"
       ]
     },
     {
@@ -128,7 +128,7 @@
       "month": 1,
       "rating": 4,
       "tags": [
-        "nonfiction"
+        "nonfiction/philosophy"
       ]
     },
     {
@@ -142,7 +142,7 @@
       "seriesNumber": 2,
       "rating": 5,
       "tags": [
-        "mystery"
+        "mystery/gothic"
       ]
     },
     {
@@ -154,7 +154,7 @@
       "month": 2,
       "rating": 3,
       "tags": [
-        "historical_fiction"
+        "historical_fiction/war"
       ]
     },
     {
@@ -168,7 +168,7 @@
       "seriesNumber": 1,
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -180,7 +180,7 @@
       "month": 2,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/post_apocalyptic"
       ]
     },
     {
@@ -194,8 +194,8 @@
       "seriesNumber": 1,
       "rating": 5,
       "tags": [
-        "thriller",
-        "historical_fiction"
+        "thriller/crime",
+        "historical_fiction/soviet"
       ]
     },
     {
@@ -209,7 +209,7 @@
       "seriesNumber": 2,
       "rating": 2,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -221,7 +221,7 @@
       "month": 4,
       "rating": 1,
       "tags": [
-        "scifi"
+        "scifi/first_contact"
       ]
     },
     {
@@ -235,8 +235,8 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "scifi",
-        "fantasy"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -249,7 +249,7 @@
       "series": "Culture Series",
       "rating": 5,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -263,7 +263,8 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/dark",
+        "fantasy/western"
       ]
     },
     {
@@ -277,7 +278,8 @@
       "seriesNumber": 2,
       "rating": 2,
       "tags": [
-        "fantasy"
+        "fantasy/dark",
+        "fantasy/portal"
       ]
     },
     {
@@ -291,8 +293,8 @@
       "seriesNumber": 2,
       "rating": 4,
       "tags": [
-        "thriller",
-        "historical_fiction"
+        "thriller/crime",
+        "historical_fiction/soviet"
       ]
     },
     {
@@ -306,8 +308,8 @@
       "seriesNumber": 2,
       "rating": 5,
       "tags": [
-        "scifi",
-        "fantasy"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -321,7 +323,7 @@
       "seriesNumber": 3,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -335,8 +337,8 @@
       "seriesNumber": 3,
       "rating": 4,
       "tags": [
-        "scifi",
-        "fantasy"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -350,7 +352,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -364,7 +366,7 @@
       "seriesNumber": 2,
       "rating": 5,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -378,8 +380,8 @@
       "seriesNumber": 5,
       "rating": 5,
       "tags": [
-        "scifi",
-        "fantasy"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -393,8 +395,8 @@
       "seriesNumber": 4,
       "rating": 5,
       "tags": [
-        "scifi",
-        "fantasy"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -408,7 +410,7 @@
       "seriesNumber": 4,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -422,7 +424,7 @@
       "seriesNumber": 3,
       "rating": 5,
       "tags": [
-        "historical_fiction"
+        "historical_fiction/feudal_japan"
       ]
     },
     {
@@ -436,8 +438,8 @@
       "seriesNumber": 2,
       "rating": 3,
       "tags": [
-        "historical_fiction",
-        "mystery"
+        "historical_fiction/tudor",
+        "mystery/historical"
       ]
     },
     {
@@ -451,8 +453,8 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "historical_fiction",
-        "mystery"
+        "historical_fiction/tudor",
+        "mystery/historical"
       ]
     },
     {
@@ -466,7 +468,8 @@
       "seriesNumber": 2,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/dystopian",
+        "scifi/space_opera"
       ]
     },
     {
@@ -480,7 +483,8 @@
       "seriesNumber": 3,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/space_opera",
+        "scifi/dystopian"
       ]
     },
     {
@@ -494,7 +498,7 @@
       "seriesNumber": 1,
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/dystopian"
       ]
     },
     {
@@ -508,8 +512,8 @@
       "seriesNumber": 3,
       "rating": 3,
       "tags": [
-        "mystery",
-        "historical_fiction"
+        "mystery/gothic",
+        "historical_fiction/twentieth_century"
       ]
     },
     {
@@ -521,8 +525,8 @@
       "month": 8,
       "rating": 4,
       "tags": [
-        "bookclub",
-        "literary_fiction"
+        "literary_fiction/satire",
+        "bookclub"
       ]
     },
     {
@@ -534,8 +538,9 @@
       "month": 9,
       "rating": 3,
       "tags": [
-        "bookclub",
-        "literary_fiction"
+        "literary_fiction/contemporary",
+        "historical_fiction/twentieth_century",
+        "bookclub"
       ]
     },
     {
@@ -549,7 +554,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -563,7 +568,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -575,8 +580,8 @@
       "month": 9,
       "rating": 3,
       "tags": [
-        "fantasy",
-        "scifi"
+        "fantasy/science_fantasy",
+        "scifi/planetary"
       ]
     },
     {
@@ -590,7 +595,7 @@
       "seriesNumber": 2,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -604,8 +609,8 @@
       "seriesNumber": 6,
       "rating": 3,
       "tags": [
-        "scifi",
-        "fantasy"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -617,7 +622,7 @@
       "month": 10,
       "rating": 5,
       "tags": [
-        "scifi"
+        "scifi/hard"
       ]
     },
     {
@@ -631,7 +636,7 @@
       "seriesNumber": 3,
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -645,7 +650,7 @@
       "seriesNumber": 3,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -659,7 +664,7 @@
       "seriesNumber": 2,
       "rating": 2,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -673,7 +678,7 @@
       "seriesNumber": 4,
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -687,7 +692,7 @@
       "seriesNumber": 1,
       "rating": 5,
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -743,7 +748,7 @@
       "seriesNumber": 2,
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/gaslamp"
       ]
     },
     {
@@ -756,7 +761,8 @@
       "series": "Prince of Nothing",
       "seriesNumber": 1,
       "tags": [
-        "fantasy"
+        "fantasy/grimdark",
+        "fantasy/epic"
       ]
     },
     {
@@ -770,7 +776,7 @@
       "seriesNumber": 1,
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/gaslamp"
       ]
     },
     {
@@ -784,7 +790,7 @@
       "seriesNumber": 1,
       "rating": 2,
       "tags": [
-        "scifi"
+        "scifi/social"
       ]
     },
     {
@@ -796,8 +802,8 @@
       "month": 11,
       "rating": 4,
       "tags": [
-        "bookclub",
-        "nonfiction"
+        "nonfiction/health",
+        "bookclub"
       ]
     },
     {
@@ -811,7 +817,7 @@
       "seriesNumber": 2,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/grimdark"
       ]
     },
     {
@@ -824,7 +830,7 @@
       "series": "Stormlight Archive",
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -837,7 +843,7 @@
       "series": "Stormlight Archive",
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -851,7 +857,7 @@
       "seriesNumber": 3,
       "rating": 5,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -865,7 +871,7 @@
       "seriesNumber": 2,
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/first_contact"
       ]
     },
     {
@@ -879,7 +885,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/grimdark"
       ]
     },
     {
@@ -893,7 +899,7 @@
       "seriesNumber": 4,
       "rating": 5,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -907,7 +913,7 @@
       "seriesNumber": 5,
       "rating": 2,
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -919,7 +925,8 @@
       "month": 1,
       "rating": 5,
       "tags": [
-        "literary_fiction"
+        "literary_fiction/coming_of_age",
+        "literary_fiction/queer"
       ]
     },
     {
@@ -933,7 +940,7 @@
       "seriesNumber": 3,
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/gaslamp"
       ]
     },
     {
@@ -945,7 +952,7 @@
       "month": 1,
       "rating": 2,
       "tags": [
-        "fantasy"
+        "fantasy/grimdark"
       ]
     },
     {
@@ -959,7 +966,7 @@
       "seriesNumber": 6,
       "rating": 1,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -973,7 +980,7 @@
       "seriesNumber": 3,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/grimdark"
       ]
     },
     {
@@ -987,8 +994,8 @@
       "seriesNumber": 2,
       "rating": 4,
       "tags": [
-        "fantasy",
-        "scifi"
+        "fantasy/science_fantasy",
+        "scifi/post_apocalyptic"
       ]
     },
     {
@@ -1002,7 +1009,7 @@
       "seriesNumber": 4,
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1016,8 +1023,8 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "fantasy",
-        "scifi"
+        "fantasy/science_fantasy",
+        "scifi/post_apocalyptic"
       ]
     },
     {
@@ -1029,8 +1036,9 @@
       "month": 1,
       "rating": 5,
       "tags": [
-        "bookclub",
-        "historical_fiction"
+        "historical_fiction/victorian",
+        "literary_fiction/queer",
+        "bookclub"
       ]
     },
     {
@@ -1044,7 +1052,8 @@
       "seriesNumber": 3,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/first_contact",
+        "scifi/social"
       ]
     },
     {
@@ -1058,8 +1067,8 @@
       "seriesNumber": 1,
       "rating": 1,
       "tags": [
-        "historical_fiction",
-        "fantasy"
+        "historical_fiction/imperial_china",
+        "fantasy/historical"
       ]
     },
     {
@@ -1074,7 +1083,7 @@
       "rating": 3,
       "tags": [
         "scifi/space_opera",
-        "fantasy"
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -1088,8 +1097,8 @@
       "seriesNumber": 3,
       "rating": 3,
       "tags": [
-        "fantasy",
-        "scifi"
+        "fantasy/science_fantasy",
+        "scifi/post_apocalyptic"
       ]
     },
     {
@@ -1103,8 +1112,8 @@
       "seriesNumber": 2,
       "rating": 3,
       "tags": [
-        "fantasy",
-        "scifi/space_opera"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -1116,8 +1125,8 @@
       "month": 2,
       "rating": 3,
       "tags": [
-        "bookclub",
-        "literary_fiction"
+        "literary_fiction/magical_realism",
+        "bookclub"
       ]
     },
     {
@@ -1129,8 +1138,8 @@
       "month": 3,
       "rating": 5,
       "tags": [
-        "bookclub",
-        "memoir"
+        "memoir/political",
+        "bookclub"
       ]
     },
     {
@@ -1142,8 +1151,8 @@
       "month": 3,
       "rating": 1,
       "tags": [
-        "historical_fiction",
-        "mystery"
+        "historical_fiction/medieval",
+        "mystery/historical"
       ]
     },
     {
@@ -1157,8 +1166,8 @@
       "seriesNumber": 3,
       "rating": 3,
       "tags": [
-        "fantasy",
-        "scifi/space_opera"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -1172,7 +1181,8 @@
       "seriesNumber": 1,
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1185,7 +1195,8 @@
       "series": "Revelation Space",
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/space_opera",
+        "scifi/hard"
       ]
     },
     {
@@ -1197,9 +1208,9 @@
       "month": 4,
       "rating": 4,
       "tags": [
-        "bookclub",
-        "literary_fiction",
-        "scifi"
+        "literary_fiction/satire",
+        "scifi/time_travel",
+        "bookclub"
       ]
     },
     {
@@ -1213,7 +1224,7 @@
       "seriesNumber": 2,
       "rating": 4,
       "tags": [
-        "historical_fiction"
+        "historical_fiction/colonial_asia"
       ]
     },
     {
@@ -1227,7 +1238,8 @@
       "seriesNumber": 2,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1240,7 +1252,8 @@
       "series": "Revelation Space",
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/space_opera",
+        "scifi/hard"
       ]
     },
     {
@@ -1254,7 +1267,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1267,7 +1280,8 @@
       "series": "Revelation Space",
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/space_opera",
+        "scifi/hard"
       ]
     },
     {
@@ -1281,7 +1295,8 @@
       "seriesNumber": 3,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1293,8 +1308,8 @@
       "month": 7,
       "rating": 3,
       "tags": [
-        "bookclub",
-        "literary_fiction"
+        "literary_fiction/satire",
+        "bookclub"
       ]
     },
     {
@@ -1308,7 +1323,8 @@
       "seriesNumber": 4,
       "rating": 3,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1322,7 +1338,8 @@
       "seriesNumber": 5,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1336,7 +1353,7 @@
       "seriesNumber": 2,
       "rating": 5,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1348,7 +1365,8 @@
       "month": 8,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/cyberpunk",
+        "scifi/dystopian"
       ]
     },
     {
@@ -1362,7 +1380,8 @@
       "seriesNumber": 7,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1376,7 +1395,8 @@
       "seriesNumber": 6,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1390,7 +1410,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -1402,8 +1422,8 @@
       "month": 9,
       "rating": 5,
       "tags": [
-        "bookclub",
-        "literary_fiction"
+        "literary_fiction/contemporary",
+        "bookclub"
       ]
     },
     {
@@ -1415,8 +1435,8 @@
       "month": 10,
       "rating": 3,
       "tags": [
-        "classic",
-        "literary_fiction"
+        "literary_fiction/social_novel",
+        "classic"
       ]
     },
     {
@@ -1428,8 +1448,8 @@
       "month": 10,
       "rating": 3,
       "tags": [
-        "bookclub",
-        "thriller"
+        "thriller/psychological",
+        "bookclub"
       ]
     },
     {
@@ -1443,7 +1463,8 @@
       "seriesNumber": 8,
       "rating": 5,
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1457,7 +1478,7 @@
       "seriesNumber": 2,
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -1471,7 +1492,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1486,7 +1507,7 @@
       "rating": 3,
       "finished": "2025-11-17",
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1501,7 +1522,7 @@
       "rating": 3,
       "finished": "2025-11-19",
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -1516,8 +1537,8 @@
       "rating": 4,
       "finished": "2025-11-30",
       "tags": [
-        "scifi",
-        "fantasy"
+        "scifi/space_opera",
+        "fantasy/science_fantasy"
       ]
     },
     {
@@ -1533,7 +1554,8 @@
       "started": "2025-12-01",
       "finished": "2025-12-23",
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1545,8 +1567,8 @@
       "month": 12,
       "started": "2025-12-23",
       "tags": [
-        "classic",
-        "literary_fiction"
+        "literary_fiction/social_novel",
+        "classic"
       ]
     },
     {
@@ -1560,8 +1582,8 @@
       "started": "2025-12-30",
       "finished": "2026-01-04",
       "tags": [
-        "bookclub",
-        "literary_fiction"
+        "literary_fiction/philosophical",
+        "bookclub"
       ]
     },
     {
@@ -1577,7 +1599,7 @@
       "started": "2026-01-18",
       "finished": "2026-01-26",
       "tags": [
-        "historical_fiction"
+        "historical_fiction/ancient_rome"
       ]
     },
     {
@@ -1593,7 +1615,8 @@
       "started": "2026-01-05",
       "finished": "2026-01-15",
       "tags": [
-        "fantasy"
+        "fantasy/epic",
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1609,7 +1632,7 @@
       "started": "2026-01-16",
       "finished": "2026-01-18",
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1623,8 +1646,8 @@
       "started": "2026-01-26",
       "finished": "2026-02-01",
       "tags": [
-        "bookclub",
-        "literary_fiction"
+        "literary_fiction/magical_realism",
+        "bookclub"
       ]
     },
     {
@@ -1642,7 +1665,7 @@
       "started": "2026-02-21",
       "finished": "2026-02-28",
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -1658,7 +1681,8 @@
       "started": "2026-02-02",
       "finished": "2026-02-05",
       "tags": [
-        "scifi"
+        "scifi/hard",
+        "scifi/first_contact"
       ]
     },
     {
@@ -1674,7 +1698,7 @@
       "started": "2026-02-08",
       "finished": "2026-02-09",
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -1692,7 +1716,7 @@
       "started": "2026-02-09",
       "finished": "2026-02-16",
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -1710,7 +1734,7 @@
       "started": "2026-02-05",
       "finished": "2026-02-08",
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -1726,7 +1750,7 @@
       "started": "2026-02-16",
       "finished": "2026-02-21",
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1744,7 +1768,7 @@
       "started": "2026-03-08",
       "finished": "2026-03-29",
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -1758,8 +1782,8 @@
       "started": "2026-03-01",
       "finished": "2026-03-08",
       "tags": [
-        "bookclub",
-        "scifi"
+        "scifi/social",
+        "bookclub"
       ]
     },
     {
@@ -1773,8 +1797,8 @@
       "started": "2026-03-30",
       "finished": "2026-04-03",
       "tags": [
-        "bookclub",
-        "historical_fiction"
+        "historical_fiction/alternate_history",
+        "bookclub"
       ]
     },
     {
@@ -1790,7 +1814,7 @@
       "started": "2026-04-27",
       "finished": "2026-04-30",
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -1808,7 +1832,7 @@
       "started": "2026-04-04",
       "finished": "2026-04-27",
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -1824,7 +1848,7 @@
       "started": "2026-05-03",
       "finished": "2026-05-04",
       "tags": [
-        "scifi"
+        "scifi/litrpg"
       ]
     },
     {
@@ -1840,7 +1864,7 @@
       "started": "2026-05-01",
       "finished": "2026-05-03",
       "tags": [
-        "scifi",
+        "scifi/litrpg",
         "bookclub"
       ]
     },
@@ -1857,7 +1881,7 @@
       "started": "2026-05-08",
       "finished": "2026-05-11",
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -1875,7 +1899,7 @@
       "started": "2026-05-21",
       "finished": "2026-05-31",
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -1891,7 +1915,7 @@
       "started": "2026-05-12",
       "finished": "2026-05-21",
       "tags": [
-        "scifi"
+        "scifi/litrpg"
       ]
     },
     {
@@ -1907,7 +1931,7 @@
       "started": "2026-05-04",
       "finished": "2026-05-05",
       "tags": [
-        "scifi"
+        "scifi/litrpg"
       ]
     },
     {
@@ -1923,7 +1947,7 @@
       "started": "2026-05-05",
       "finished": "2026-05-08",
       "tags": [
-        "scifi"
+        "scifi/litrpg"
       ]
     },
     {
@@ -1939,7 +1963,7 @@
       "started": "2026-06-12",
       "finished": "2026-06-21",
       "tags": [
-        "scifi"
+        "scifi/litrpg"
       ]
     },
     {
@@ -1953,7 +1977,7 @@
       "started": "2026-06-22",
       "finished": "2026-07-11",
       "tags": [
-        "literary_fiction"
+        "literary_fiction/coming_of_age"
       ]
     },
     {
@@ -1969,7 +1993,7 @@
       "started": "2026-06-01",
       "finished": "2026-06-07",
       "tags": [
-        "scifi"
+        "scifi/litrpg"
       ]
     },
     {
@@ -1985,7 +2009,7 @@
       "started": "2026-06-07",
       "finished": "2026-06-11",
       "tags": [
-        "scifi"
+        "scifi/litrpg"
       ]
     },
     {
@@ -1999,9 +2023,9 @@
       "started": "2026-07-08",
       "finished": "2026-07-24",
       "tags": [
-        "literary_fiction",
-        "bookclub",
-        "historical_fiction"
+        "literary_fiction/retelling",
+        "historical_fiction/american",
+        "bookclub"
       ]
     },
     {
@@ -2017,8 +2041,9 @@
       "started": "2026-07-23",
       "finished": "2026-08-06",
       "tags": [
-        "scifi",
-        "#recomended_by/Jeroen-Vlek"
+        "scifi/space_opera",
+        "scifi/military",
+        "recommended_by/Jeroen-Vlek"
       ]
     },
     {
@@ -2034,7 +2059,8 @@
       "started": "2026-08-06",
       "finished": "2026-08-09",
       "tags": [
-        "scifi"
+        "scifi/military",
+        "mystery/scifi"
       ]
     },
     {
@@ -2047,8 +2073,8 @@
       "started": "2026-08-09",
       "finished": "2026-08-16",
       "tags": [
-        "literary_fiction",
-        "historical_fiction",
+        "literary_fiction/social_novel",
+        "historical_fiction/twentieth_century",
         "contemporary_classic"
       ]
     },
@@ -2065,7 +2091,7 @@
       "started": "2026-09-24",
       "finished": "2026-09-27",
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -2081,8 +2107,8 @@
       "started": "2026-09-27",
       "finished": "2026-10-12",
       "tags": [
-        "horror",
-        "scifi/space_opera"
+        "scifi/space_opera",
+        "horror/cosmic"
       ]
     },
     {
@@ -2100,7 +2126,7 @@
       "started": "2026-10-12",
       "finished": "2026-10-24",
       "tags": [
-        "fantasy"
+        "fantasy/epic"
       ]
     },
     {
@@ -2116,7 +2142,8 @@
       "started": "2026-10-24",
       "finished": "2026-11-09",
       "tags": [
-        "scifi/space_opera"
+        "scifi/space_opera",
+        "horror/cosmic"
       ]
     },
     {
@@ -2130,9 +2157,8 @@
       "started": "2026-11-26",
       "finished": "2026-11-28",
       "tags": [
-        "scifi",
-        "fantasy",
-        "horror"
+        "fantasy/science_fantasy",
+        "horror/science_fiction"
       ]
     },
     {
@@ -2148,7 +2174,8 @@
       "started": "2026-11-09",
       "finished": "2026-11-26",
       "tags": [
-        "scifi/space_opera"
+        "scifi/space_opera",
+        "horror/cosmic"
       ]
     },
     {
@@ -2162,8 +2189,8 @@
       "started": "2026-11-29",
       "finished": "2026-12-07",
       "tags": [
-        "historical_fiction",
-        "horror"
+        "historical_fiction/victorian",
+        "horror/survival"
       ]
     },
     {
@@ -2179,7 +2206,7 @@
       "started": "2026-12-04",
       "finished": "2026-12-17",
       "tags": [
-        "scifi"
+        "scifi/military"
       ]
     },
     {
@@ -2193,8 +2220,8 @@
       "started": "2026-12-04",
       "finished": "2026-12-14",
       "tags": [
-        "literary_fiction",
-        "historical_fiction",
+        "literary_fiction/family_saga",
+        "historical_fiction/american",
         "bookclub"
       ]
     },

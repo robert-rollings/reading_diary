@@ -4,7 +4,9 @@ author: "[[Umberto Eco]]"
 year: 2025
 month: 3
 rating: 1
-tags: [historical_fiction, mystery]
+tags:
+  - historical_fiction/medieval
+  - mystery/historical
 ---
 
 This was a very different book to the historical novels that I have read in the past.

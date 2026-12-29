@@ -8,7 +8,8 @@ series_number: 5
 rating: 4
 started: 2026-05-12
 finished: 2026-05-21
-tags: [scifi]
+tags:
+  - scifi/litrpg
 ---
 
 Another immensely entertaining entry in the [[Dungeon Crawler Carl (series)|Dungeon Crawler Carl]] series. Binnimann is starting to expand on his theme as we start to see more of the nature of society outside of Earth. It becomes clear that technological sophistication and respect for life do not go together. The universe starts to seem more and more like Ancient Rome. The Dungeon a great coliseum and the way to keep the plebs happy.

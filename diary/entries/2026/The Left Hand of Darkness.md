@@ -6,7 +6,9 @@ month: 3
 rating: 4
 started: 2026-03-01
 finished: 2026-03-08
-tags: [bookclub, scifi]
+tags:
+  - scifi/social
+  - bookclub
 ---
 
 The Left Hand of Darkness is an interesting book. It uses a science fiction premise as a means to conduct a thought experiment — what if gender wasn’t the organizing principle of society? It succeeds as a critique of gender roles. Ai, the Envoy, only superficially examines his own latent misogyny. His fundamental assumptions about masculinity and strength, and femininity (effeminacy) as weakness, are woven through the narrative. His failure to confront this makes the message more poignant, though on a casual read this nuance could easily be lost.

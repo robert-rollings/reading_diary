@@ -6,7 +6,8 @@ month: 9
 series: "[[The Murderbot Diaries]]"
 series_number: 1
 rating: 4
-tags: [scifi]
+tags:
+  - scifi/military
 ---
 
 A very short novel — I finished it in about two days. I loved the premise: a robot that manages to break free of its controls, but chooses not to rebel directly or violently against its masters. Instead, it rebels by “doing a bad job” — the archetypal rebellion of a servant. The writing is fast-paced, with short, punchy sentences. The perspective of the SecBot (Murderbot) as a true outsider adds richness to the narrative and aligns well with its wry humor.

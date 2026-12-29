@@ -5,7 +5,9 @@ year: 2025
 month: 6
 series: "[[Revelation Space]]"
 rating: 3
-tags: [scifi]
+tags:
+  - scifi/space_opera
+  - scifi/hard
 ---
 
 Reynolds closes his Revelation Space cycle with a novel that manages to feel both vast and oddly intimate. On the grand-opera side we get kilometre-high cathedrals trundling across a moon, spectacular lighthugger battles, and the slow, chilling reveal of just how hard the Inhibitors will fight. Yet the book’s heart is personal: the water-world interlude with the Jugglers and Clavain’s quiet sacrifice reads like a chamber piece, and the chapter-by-chapter date stamps hide a sly time-loop puzzle that rewards careful readers (I grinned when I realised Rashmika was Aura).

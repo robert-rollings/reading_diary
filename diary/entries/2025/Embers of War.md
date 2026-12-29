@@ -6,7 +6,8 @@ month: 11
 series: "[[Embers of War (series)|Embers of War]]"
 series_number: 1
 rating: 4
-tags: [scifi]
+tags:
+  - scifi/space_opera
 ---
 
 > A new, grittier, Culture series?

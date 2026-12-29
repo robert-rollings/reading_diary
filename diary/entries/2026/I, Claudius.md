@@ -8,7 +8,8 @@ series_number: 1
 rating: 4
 started: 2026-01-18
 finished: 2026-01-26
-tags: [historical_fiction]
+tags:
+  - historical_fiction/ancient_rome
 ---
 
 This is a work of profound scholarship and ambition and ultimately art. I believe _I, Claudius_ is an inspiration for other authors of historical fiction I have read (Hilary Mantel & James Clavels) who share his intimate style and focus on motivations and inner lives of their characters. I strongly believe that [[Christopher Ruocchio]] was influenced by Graves. His Empire is modeled on ancient Rome and we see that world of intrigue war and violence through Hadrian's narration of his own autobiography.

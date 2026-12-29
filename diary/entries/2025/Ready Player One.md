@@ -4,7 +4,9 @@ author: "[[Ernest Cline]]"
 year: 2025
 month: 8
 rating: 4
-tags: [scifi]
+tags:
+  - scifi/cyberpunk
+  - scifi/dystopian
 ---
 
 The book’s three-part structure worked well, each section mirroring the quest stages within the OASIS and Wade’s experiences in the real world.

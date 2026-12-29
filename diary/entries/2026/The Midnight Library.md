@@ -6,7 +6,9 @@ month: 1
 rating: 2
 started: 2026-01-26
 finished: 2026-02-01
-tags: [bookclub, literary_fiction]
+tags:
+  - literary_fiction/magical_realism
+  - bookclub
 ---
 
 This novel has been extremely successful, attracting praise from celebrities and broadsheet newspapers such as The Guardian and The Times. It is firmly situated in the realm of popular literary fiction: accessible, reassuring, and undemanding. It asks very little of its reader, and its ambitions are correspondingly modest. The moral is universal, the metaphors are clichéd, and the prose lacks subtlety:

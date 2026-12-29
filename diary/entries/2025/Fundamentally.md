@@ -4,7 +4,9 @@ author: "[[Nussaibah Younis]]"
 year: 2025
 month: 7
 rating: 3
-tags: [bookclub, literary_fiction]
+tags:
+  - literary_fiction/satire
+  - bookclub
 ---
 
 This short novel orbits a tight cast of characters, some of whom felt exaggerated to the point of caricature. Lionie (Nadia’s boss) and Tom (the macho security guy) especially seemed sketched to make a satirical point rather than emerge as fully formed individuals.

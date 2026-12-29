@@ -4,7 +4,9 @@ author: "[[Charles Dickens]]"
 year: 2025
 month: 12
 started: 2025-12-23
-tags: [classic, literary_fiction]
+tags:
+  - literary_fiction/social_novel
+  - classic
 ---
 
 Did not finish

@@ -8,7 +8,7 @@ series_number: 4
 rating: 3
 started: 2026-02-08
 tags:
-  - scifi
+  - scifi/military
 finished: 2026-02-09
 ---
 

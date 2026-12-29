@@ -11,9 +11,8 @@ rating: 4
 started: 2026-11-26
 finished: 2026-11-28
 tags:
-  - scifi
-  - fantasy
-  - horror
+  - fantasy/science_fantasy
+  - horror/science_fiction
 ---
 # The Demon Star by Jesse Aragon
 

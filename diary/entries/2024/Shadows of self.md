@@ -6,7 +6,8 @@ month: 11
 series: "[[Wax and Wayne]]"
 series_number: 2
 rating: 3
-tags: [fantasy]
+tags:
+  - fantasy/gaslamp
 ---
 
 Enjoyable adventure. More of the comers opening up. Nothing ground breaking on the previous novels.

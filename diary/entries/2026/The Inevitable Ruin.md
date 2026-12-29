@@ -8,7 +8,8 @@ series_number: 7
 rating: 4
 started: 2026-06-07
 finished: 2026-06-11
-tags: [scifi]
+tags:
+  - scifi/litrpg
 ---
 
 I'm starting to enjoy [[Dungeon Crawler Carl (series)|Dungeon Crawler Carl]] more and more. The humour is becoming more pointed, the situations more absurd but Dinniman is reaching higher with boarder themes and critique of humanity.

@@ -11,7 +11,7 @@ rating: 2
 started: 2026-12-04
 finished: 2026-12-17
 tags:
-  - scifi
+  - scifi/military
 ---
 # Platform Decay by Martha Wells
 

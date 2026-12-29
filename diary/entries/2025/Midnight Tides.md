@@ -6,7 +6,9 @@ month: 7
 series: "[[Malazan Book of the Fallen]]"
 series_number: 5
 rating: 4
-tags: [fantasy]
+tags:
+  - fantasy/epic
+  - fantasy/grimdark
 ---
 
 I was initially disappointed by the absence of the Bridgeburners and other familiar faces — Erikson's abrupt shift to an entirely new continent and cast felt like a gamble. But by the end, I found myself deeply moved and impressed. Midnight Tides introduced a fresh, richly drawn group of characters, and among them, Trull Sengar stood out: a man caught between duty, justice, and conscience, whose internal struggle shaped much of the novel’s emotional heart.

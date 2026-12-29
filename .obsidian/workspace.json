@@ -215,9 +215,7 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1798536626675-dbq7v2o",
-                      "conversationId": null,
-                      "draftModel": "sonnet",
-                      "providerId": "claude"
+                      "conversationId": "conv-1798536926049-azhkds4co"
                     }
                   ],
                   "activeTabId": "tab-1798536626675-dbq7v2o",
@@ -253,6 +251,8 @@
   },
   "active": "0894514fc47026c7",
   "lastOpenFiles": [
+    "CLAUDE.md",
+    "AGENTS.md",
     "diary/authors/Peter F. Hamilton.md",
     "diary/entries/2026/The Reality Dysfunction.md",
     "diary/entries/2026/The Neutronium Alchemist.md",
@@ -277,8 +277,6 @@
     "diary/templates/entry.md",
     "diary/series_overview.md",
     "diary/entries/2026/Fool's Errand.md",
-    "diary/series/Tawny Man (series).md",
-    "diary/series/Realm of the Elderlings.md",
     "diary/series",
     "diary/authors",
     "scripts/_link_entries.py",

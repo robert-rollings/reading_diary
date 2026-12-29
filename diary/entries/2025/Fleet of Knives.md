@@ -7,7 +7,8 @@ series: "[[Embers of War (series)|Embers of War]]"
 series_number: 2
 rating: 3
 finished: 2025-11-17
-tags: [scifi]
+tags:
+  - scifi/space_opera
 ---
 
 > A wild space adventure with little emotional depth.

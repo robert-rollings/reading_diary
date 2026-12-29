@@ -7,7 +7,8 @@ series: "[[The Murderbot Diaries]]"
 series_number: 3
 rating: 3
 finished: 2025-11-19
-tags: [scifi]
+tags:
+  - scifi/military
 ---
 
 > An adventure story with a little philosophical seasoning.

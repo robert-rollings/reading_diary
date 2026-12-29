@@ -8,7 +8,9 @@ series_number: 1
 rating: 2
 started: 2026-02-02
 finished: 2026-02-05
-tags: [scifi]
+tags:
+  - scifi/hard
+  - scifi/first_contact
 ---
 
 This is a novel filled with ideas. the nature of sentience, cociousness and free will. The question asked _is sentience really all that great - is it an advantage or a drawback - can an inteligent being be unaware?_  These themes are compelling and are subtly worked in from the begining with Siri's awareness of his world irreparably changed by his radical hemispherectomy at as a child.

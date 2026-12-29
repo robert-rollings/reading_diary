@@ -4,7 +4,10 @@ author: "[[Kurt Vonnegut]]"
 year: 2025
 month: 4
 rating: 4
-tags: [bookclub, literary_fiction, scifi]
+tags:
+  - literary_fiction/satire
+  - scifi/time_travel
+  - bookclub
 ---
 
 Enjoyed this a great deal. I enjoyed the ambiguity. Is the main character delusional or is he really jumping through time; has he really been abducted by aliens and put in a zoo or is this his psyche’s way of processing the trauma that he has been through in the war.

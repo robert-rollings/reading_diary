@@ -8,7 +8,8 @@ series_number: 6
 rating: 4
 started: 2026-06-01
 finished: 2026-06-07
-tags: [scifi]
+tags:
+  - scifi/litrpg
 ---
 
 The Dungeon crawler carl book I enjoyed the most. On reflection what Dinniman started as a joke with the first novel _[[Dungeon Crawler Carl]]_ has turned into an epic tale. Where I have been frustrated by Neil Gaiman's re-use of plot structures and tropes I find Dinniman's Dungeon Crawler carl compelling.

@@ -11,8 +11,8 @@ rating: 4
 started: 2026-11-29
 finished: 2026-12-07
 tags:
-  - historical_fiction
-  - horror
+  - historical_fiction/victorian
+  - horror/survival
 ---
 # The Terror by Dan Simmons
 

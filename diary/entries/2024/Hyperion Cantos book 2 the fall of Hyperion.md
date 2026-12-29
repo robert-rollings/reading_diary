@@ -6,7 +6,8 @@ month: 3
 series: "[[Hyperion Cantos]]"
 series_number: 2
 rating: 2
-tags: [scifi]
+tags:
+  - scifi/space_opera
 ---
 
 Overly long and mystical. Enjoyable in parts. Might consider reading more of the series.

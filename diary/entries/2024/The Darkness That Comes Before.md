@@ -5,7 +5,9 @@ year: 2024
 month: 11
 series: "[[Prince of Nothing]]"
 series_number: 1
-tags: [fantasy]
+tags:
+  - fantasy/grimdark
+  - fantasy/epic
 ---
 
 Did not finish

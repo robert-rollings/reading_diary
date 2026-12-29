@@ -4,7 +4,9 @@ author: "[[Haruki Murakami]]"
 year: 2025
 month: 2
 rating: 3
-tags: [bookclub, literary_fiction]
+tags:
+  - literary_fiction/magical_realism
+  - bookclub
 ---
 
 This book spancs many genres. Psychological thriller, fantasy, romance and science fiction and mystery. The weaves these styles together to build a character study of Toru Okada. Characters are told very much from Toru's perspective. Or in letters that he recieves from other characters. At many points in the story, especially in Book 2 and most of Book 3 I was convinced that Toru was insane, that he had suffered a psychotic break and his internal world was completely dissociated from the real world. The ending though shows that maybe this was just real.

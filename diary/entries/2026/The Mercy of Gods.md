@@ -8,7 +8,8 @@ series_number: 1
 rating: 4
 started: 2026-02-16
 finished: 2026-02-21
-tags: [scifi]
+tags:
+  - scifi/space_opera
 ---
 
 What fun. This is a very different premise and world to that of the Expanse. I was frustrated in the first half of the novel finding the cycles of ever worsening suffering bleak and repetative than engaging and enjoyable. In the lattter half I found that the first half was a neccessary crucible for the world and the Corrax that Corey was building.

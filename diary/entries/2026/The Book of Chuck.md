@@ -11,8 +11,8 @@ rating: 5
 started: 2026-12-04
 finished: 2026-12-14
 tags:
-  - literary_fiction
-  - historical_fiction
+  - literary_fiction/family_saga
+  - historical_fiction/american
   - bookclub
 ---
 # The Book of Chuck by Latoya Watkins

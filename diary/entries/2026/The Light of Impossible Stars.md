@@ -8,7 +8,8 @@ series_number: 3
 rating: 3
 started: 2026-01-16
 finished: 2026-01-18
-tags: [scifi]
+tags:
+  - scifi/space_opera
 ---
 
 The concluding chapter in Powell’s space opera is competent and engaging with good world building and excellent pace. Short sharp chapters and shifting perspectives, but to my mind, unexceptional. In this final instalment, Powell crystallises the themes of individuality and moral choice: it is the actions and choices that make a person—human or otherwise. Organisations that seek to strip away that agency are suspect. As one passage puts it:

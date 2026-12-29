@@ -8,7 +8,9 @@ series_number: 10
 rating: 5
 started: 2026-01-05
 finished: 2026-01-15
-tags: [fantasy]
+tags:
+  - fantasy/epic
+  - fantasy/grimdark
 ---
 
 The conclusion to such an epic work defies a review that is succinct. The first—and most important—question I have to ask is: _Did Erikson deserve the trust I placed in him upon finishing_ **[[Dust of Dreams]]**? The answer is yes.  

@@ -11,9 +11,9 @@ rating: 5
 started: 2026-07-08
 finished: 2026-07-24
 tags:
-  - literary_fiction
+  - literary_fiction/retelling
+  - historical_fiction/american
   - bookclub
-  - historical_fiction
 ---
 
 

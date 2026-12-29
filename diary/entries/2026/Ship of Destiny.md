@@ -10,7 +10,8 @@ parent_series_number: 6
 rating: 4
 started: 2026-05-21
 finished: 2026-05-31
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 The nature of strength and power is explored deeply by Hobb. Kennet's power is brittle. He seeks power and strength to protect himself from a terrible past and from the deep insecurity and fear he always fears. He was Igot's victim and he will never be a victim again - and so he creates victims and manipulates others. If he dominates and is feared then he is safe. Kennet does good only in the service of keeping himself in place. His power is used to selfish ends and by accident does good. The Satrap Cosgo has power through entitlement, he has earned nothing. He consumes those around him because he can and he has never understood his obligations to others.

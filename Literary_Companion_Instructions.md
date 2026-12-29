@@ -41,15 +41,30 @@ series_number: 8
 rating: 3
 started: 2026-06-12
 finished: 2026-06-21
-tags: [scifi]
+tags:
+  - scifi/litrpg
 ---
 
 [Review text]
 ```
 
-`rating` is 1–5 (omitted if not yet rated). `started`/`finished` are omitted when unknown — for older entries, `year`/`month` are the only reliable placement in time. `tags` are plain words (no `#`).
+`rating` is 1–5 (omitted if not yet rated). `started`/`finished` are omitted when unknown — for older entries, `year`/`month` are the only reliable placement in time. `tags` are written without `#`; see Tags below.
 
 The `index.json` file mirrors this per entry: `id`, `title`, `author`, `year`, `month`, `series`, `seriesNumber`, `rating`, `started`, `finished`, `tags`, and `path` (pointing to the entry note). A top-level `series_table` records Robert's overall impressions of series, sourced from `diary/series_overview.md`.
+
+---
+
+## Tags
+
+Genre tags are always nested as `genre/subgenre`, e.g. `fantasy/grimdark` or `scifi/space_opera`. Never use a bare genre such as `scifi` or `fantasy`.
+
+- Parent genres in use: `scifi`, `fantasy`, `horror`, `mystery`, `thriller`, `historical_fiction`, `literary_fiction`, `memoir`, `nonfiction`.
+- A book can carry several genre tags, including more than one parent: `scifi/space_opera` and `fantasy/science_fantasy`.
+- Reuse an existing subgenre from `diary/index.json` before inventing a new one. Use lowercase with underscores.
+- Flat tags are only for things that are not genres: `bookclub`, `classic`, `contemporary_classic`.
+- Recommendations are tagged `recommended_by/Name`, e.g. `recommended_by/Jeroen-Vlek`.
+
+When counting or filtering by genre, match on the parent: "how many scifi books" includes every `scifi/…` tag, and counts each book once.
 
 ---
 

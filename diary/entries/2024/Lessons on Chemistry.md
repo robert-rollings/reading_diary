@@ -4,7 +4,10 @@ author: "[[Bonnie Garmus]]"
 year: 2024
 month: 9
 rating: 3
-tags: [bookclub, literary_fiction]
+tags:
+  - literary_fiction/contemporary
+  - historical_fiction/twentieth_century
+  - bookclub
 ---
 
 Enjoyable family saga. Elizabeth Zott the protagonist did not feel real. She is too perfect. She represents the ideal modern female. Independent and courageous.

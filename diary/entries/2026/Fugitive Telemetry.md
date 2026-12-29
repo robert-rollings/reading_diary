@@ -11,6 +11,7 @@ rating: 4
 started: 2026-08-06
 finished: 2026-08-09
 tags:
-  - scifi
+  - scifi/military
+  - mystery/scifi
 ---
 

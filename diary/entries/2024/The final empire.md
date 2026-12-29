@@ -6,7 +6,8 @@ month: 9
 series: "[[Mistborn]]"
 series_number: 1
 rating: 4
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 Starts like a heist story as a crew are brought together but expands to be so much more. Who is this immortal “Lord Ruler”

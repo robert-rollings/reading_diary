@@ -6,7 +6,8 @@ month: 11
 series: "[[The Murderbot Diaries]]"
 series_number: 2
 rating: 3
-tags: [scifi]
+tags:
+  - scifi/military
 ---
 
 > An entertaining action sci-fi novel with a satirical edge and a deeper philosophical question: what does it mean to be "Human"

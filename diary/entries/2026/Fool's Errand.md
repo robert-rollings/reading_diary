@@ -10,7 +10,7 @@ parent_series_number: 7
 started: 2026-10-12
 finished: 2026-10-24
 tags:
-  - fantasy
+  - fantasy/epic
 rating: 3
 ---
 # Fool's Errand by Robin Hobb

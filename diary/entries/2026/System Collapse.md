@@ -11,7 +11,7 @@ rating: 3
 started: 2026-09-24
 finished: 2026-09-27
 tags:
-  - scifi
+  - scifi/military
 ---
 # System Collapse by Martha Wells
 

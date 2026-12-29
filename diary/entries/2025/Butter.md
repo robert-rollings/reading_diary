@@ -4,7 +4,9 @@ author: "[[Asako Yuzuki]]"
 year: 2025
 month: 9
 rating: 5
-tags: [bookclub, literary_fiction]
+tags:
+  - literary_fiction/contemporary
+  - bookclub
 ---
 
 This was one of the most immersive and thought-provoking novels I’ve read for book club. At first, I was struck by the contradictions: glorious descriptions of food set against social judgment, self-judgment, and the suffocating weight of gender roles. Yuzuki writes entirely from a woman’s perspective, and the novel becomes a feminist lens — critical of patriarchal hypocrisy, yet deeply attentive to women’s inner contradictions.

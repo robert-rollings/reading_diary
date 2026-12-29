@@ -10,7 +10,8 @@ parent_series_number: 1
 rating: 4
 started: 2026-02-05
 finished: 2026-02-08
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 The Assasin's Apprentice enthralled me. I reluctantly put it asside when I had to sleep and I picked it up eagerly in the morning when I worke. The reading of it filled a rainy weekend which otherwise would have been dull and grey.

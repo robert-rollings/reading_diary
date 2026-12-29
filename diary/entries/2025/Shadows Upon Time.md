@@ -7,7 +7,9 @@ series: "[[The Sun Eater]]"
 series_number: 7
 rating: 4
 finished: 2025-11-30
-tags: [scifi, fantasy]
+tags:
+  - scifi/space_opera
+  - fantasy/science_fantasy
 ---
 
 > **An epic and ambiguous ending to a modern classic.**

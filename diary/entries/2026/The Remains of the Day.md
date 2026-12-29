@@ -11,8 +11,8 @@ rating:
 started: 2026-08-09
 finished: 2026-08-16
 tags:
-  - literary_fiction
-  - historical_fiction
+  - literary_fiction/social_novel
+  - historical_fiction/twentieth_century
   - contemporary_classic
 ---
 

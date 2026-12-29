@@ -10,7 +10,8 @@ parent_series_number: 3
 rating: 5
 started: 2026-02-21
 finished: 2026-02-28
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 I could not put this down. I read and read — pushing myself well past bedtimes and ignoring almost everything else. I felt the world drawn by Hobb viscerally, and I felt the pain, hate, and love that swim through this book like the current of a pulling river. The frustration of love denied, the acceptance of loss, and the hope for the future.

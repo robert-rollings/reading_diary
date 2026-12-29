@@ -10,7 +10,8 @@ parent_series_number: 5
 rating: 4
 started: 2026-04-04
 finished: 2026-04-27
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 Enjoyable nautical romp. Hobb keeps the tension up and the character development coming. This was very much a middle novel. The scene has been set for all the threads to weave together. Satrap, Bingtown and Rain River Traders, The Veserit's and the Pirates. With a grumpy dragon thrown in. 

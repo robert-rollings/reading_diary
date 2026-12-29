@@ -4,7 +4,9 @@ author: "[[Rebecca F Kuang]]"
 year: 2024
 month: 8
 rating: 4
-tags: [bookclub, literary_fiction]
+tags:
+  - literary_fiction/satire
+  - bookclub
 ---
 
 This was a challenging read. It felt like an extended anxiety nightmare. The protagonist is entirely unlikeable. At points I found myself rooting for her if only so her pain would end.

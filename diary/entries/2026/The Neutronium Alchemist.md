@@ -8,6 +8,7 @@ finished: 2026-11-09
 rating: 3
 tags:
   - scifi/space_opera
+  - horror/cosmic
 year: 2026
 month: 10
 ---

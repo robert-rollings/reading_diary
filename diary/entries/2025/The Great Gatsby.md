@@ -4,7 +4,9 @@ author: "[[F. Scott Fitzgerald]]"
 year: 2025
 month: 10
 rating: 3
-tags: [classic, literary_fiction]
+tags:
+  - literary_fiction/social_novel
+  - classic
 ---
 
 >A glittering tragedy of love and illusion — dazzling to the eye, but cold to the touch.

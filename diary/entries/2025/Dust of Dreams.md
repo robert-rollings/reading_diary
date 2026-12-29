@@ -8,7 +8,9 @@ series_number: 9
 rating: 3
 started: 2025-12-01
 finished: 2025-12-23
-tags: [fantasy]
+tags:
+  - fantasy/epic
+  - fantasy/grimdark
 ---
 
 It is hard to write a review of the ninth Malazan Book of The Fallen - "Dust of Dreams" not because it is great or terrible (it is neither) or because I did not like it. But rather it is the penultimate book and I must hold to my faith that Erikson will be able to bring this rambling, incredible, frustrating maze of a story to a satisfying conclusion in the Crippled God.

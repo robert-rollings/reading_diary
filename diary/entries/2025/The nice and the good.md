@@ -6,7 +6,9 @@ month: 12
 rating: 4
 started: 2025-12-30
 finished: 2026-01-04
-tags: [bookclub, literary_fiction]
+tags:
+  - literary_fiction/philosophical
+  - bookclub
 ---
 
 I read the introduction to _The nice and the Good_ by Catherine Bates. I wish I had not. The introduction colored my own interpretation of the novel and I cant escape the fact that Bates has influences, poluted, my own reading. With that given as a caveat here is my reflection on the _The nice and the good_.

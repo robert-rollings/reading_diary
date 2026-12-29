@@ -11,8 +11,9 @@ rating: 3
 started: 2026-07-23
 finished: 2026-08-06
 tags:
-  - scifi
-  - "#recomended_by/Jeroen-Vlek"
+  - scifi/space_opera
+  - scifi/military
+  - recommended_by/Jeroen-Vlek
 ---
 An interesting exploration of free will and the nature of existence. What is it like to inhabit more than one body at once, how can one be in conflict with oneself but at the same time whole and a single unitary person.
 

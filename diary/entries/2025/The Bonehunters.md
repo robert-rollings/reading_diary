@@ -6,7 +6,9 @@ month: 8
 series: "[[Malazan Book of the Fallen]]"
 series_number: 6
 rating: 4
-tags: [fantasy]
+tags:
+  - fantasy/epic
+  - fantasy/grimdark
 ---
 
 > Admired more than I loved. The story didn’t grip me quite as tightly as other Malazan entries, but the moral complexity, thematic richness, and depth of character development made this one of the most intellectually satisfying in the series so far.

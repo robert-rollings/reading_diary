@@ -4,7 +4,9 @@ author: "[[Alex Michaelides]]"
 year: 2025
 month: 10
 rating: 3
-tags: [bookclub, thriller]
+tags:
+  - thriller/psychological
+  - bookclub
 ---
 
 I’m conflicted about The Silent Patient. At first, I found the first-person perspective irritating — as I often do — because it narrows the lens through which we see the world. Few novels use it well; To Kill a Mockingbird is one that succeeds. While the first-person narration initially grated on me, I began to wonder whether Michaelides intended that discomfort — perhaps inviting readers to feel the same constrained, self-justifying perspective that Theo himself inhabits. His motivations are clear and self-justified, yet riddled with contradiction. He insists he could never kill, yet he harms with impunity. He sees himself as a healer and helper of others, but suffers no remorse for the pain he causes.

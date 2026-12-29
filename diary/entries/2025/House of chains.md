@@ -6,7 +6,9 @@ month: 7
 series: "[[Malazan Book of the Fallen]]"
 series_number: 4
 rating: 3
-tags: [fantasy]
+tags:
+  - fantasy/epic
+  - fantasy/grimdark
 ---
 
 Another enjoyable read from Erikson. Yet again I was impressed by the scope and scale of his tale. His building of atmosphere was very strong. Rakaru’s aura of menace and intense paranoia came across well.

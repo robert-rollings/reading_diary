@@ -10,7 +10,8 @@ parent_series_number: 2
 rating: 4
 started: 2026-02-09
 finished: 2026-02-16
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 The second novel in the Farseer Trilogy is frustrating but neccessarily so. We pick-up Fitz on his journey back to Buckeep and his recovery from his poisining in the Mountain Kingdom. Regal's power grows with Verity's absence and Regal's plot to usurp both Verity and King Shrewd.

@@ -11,8 +11,8 @@ rating: 3
 started: 2026-09-27
 finished: 2026-10-12
 tags:
-  - horror
   - scifi/space_opera
+  - horror/cosmic
 ---
 ## The reality dysfunction by Peter F. Hamilton
 

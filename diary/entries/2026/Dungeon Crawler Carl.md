@@ -8,7 +8,9 @@ series_number: 1
 rating: 3
 started: 2026-05-01
 finished: 2026-05-03
-tags: [scifi, bookclub]
+tags:
+  - scifi/litrpg
+  - bookclub
 ---
 
 Highly original and entertaining holiday reading. Obvious theme of untrammelled corporate greed and colonialism with a big dose of criticism of the current wave of unscripted TV.

@@ -6,7 +6,8 @@ month: 10
 series: "[[Mistborn]]"
 series_number: 2
 rating: 2
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 Entertaining. Good twist at the end. Good pace. Will likely read the next one.

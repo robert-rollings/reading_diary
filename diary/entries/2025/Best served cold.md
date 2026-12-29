@@ -4,7 +4,8 @@ author: "[[Joe Abercrombie]]"
 year: 2025
 month: 1
 rating: 2
-tags: [fantasy]
+tags:
+  - fantasy/grimdark
 ---
 
 I expected another deeply dark tale from Abercrombie and this was delivered. I wasn't sure what to expect.

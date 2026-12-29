@@ -6,7 +6,9 @@ month: 10
 series: "[[Malazan Book of the Fallen]]"
 series_number: 8
 rating: 5
-tags: [fantasy]
+tags:
+  - fantasy/epic
+  - fantasy/grimdark
 ---
 
 My favourite of the Malazan Book of the Fallen so far. The central theme in this novel is compassion — compassion for the self and for others. We see this quality embodied in Anomander Rake (“What he does he does for others”), in Nimander, Chaur, Gruntle, Monkrat, Bridgeburner Setoc in her hair shirt, and Harllo’s friend, Orfantal. Most poignantly, there is Pearl, carrying the burdens of others within the dark world of Dragnipur, Rake’s sword. For these characters, compassion and selflessness are as natural as breathing.

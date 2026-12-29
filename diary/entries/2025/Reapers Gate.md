@@ -6,7 +6,9 @@ month: 8
 series: "[[Malazan Book of the Fallen]]"
 series_number: 7
 rating: 4
-tags: [fantasy]
+tags:
+  - fantasy/epic
+  - fantasy/grimdark
 ---
 
 I was captivated by the adventure and again found myself enthralled by the characters and the world Erikson has woven. This novel felt like a set piece — packed with major events, considerable plot development, and the resolution of a three-book arc with Rhulad’s tragic existence finally brought to an end.

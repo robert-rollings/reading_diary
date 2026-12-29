@@ -10,7 +10,8 @@ parent_series_number: 4
 rating: 4
 started: 2026-03-08
 finished: 2026-03-29
-tags: [fantasy]
+tags:
+  - fantasy/epic
 ---
 
 Another engaging and thrilling story from the world of the Elderlings. *Ship of Magic* demonstrates Hobb's versatility as a writer. The use of the first person in *The [[Farseer Trilogy]]* is suited to the claustrophobic world of court politics and personal sacrifice. In *Ship of Magic*, Hobb needs to broaden her readers' horizon. A first-person perspective would not have worked on the wide open seas. The multiple perspectives used give a sense of scale and grandeur to Hobb's world that was implied in *Farseer* but are drawn vividly in the world of Althea and Vivacia.

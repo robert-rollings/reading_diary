@@ -6,7 +6,9 @@ month: 4
 rating: 3
 started: 2026-03-30
 finished: 2026-04-03
-tags: [bookclub, historical_fiction]
+tags:
+  - historical_fiction/alternate_history
+  - bookclub
 ---
 
 This book is a work of speculative historical fiction. Imagining a world where it was the Inca and the Aztecs that invaded and conquered Europe rather than Spain, Portugal and Britain who took the Americas.

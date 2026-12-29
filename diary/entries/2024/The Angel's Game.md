@@ -6,7 +6,8 @@ month: 1
 series: "[[Cemetery of Forgotten Books]]"
 series_number: 2
 rating: 5
-tags: [mystery]
+tags:
+  - mystery/gothic
 ---
 
 Psychological thriller with ambiguous ending. Second in the graveyard of forgotten books series.

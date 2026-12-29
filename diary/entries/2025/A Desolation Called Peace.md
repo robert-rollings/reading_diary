@@ -6,7 +6,8 @@ month: 8
 series: "[[Teixcalaan]]"
 series_number: 2
 rating: 5
-tags: [scifi]
+tags:
+  - scifi/space_opera
 ---
 
 This novel explores individuality and personhood with greater depth than its predecessor, especially through Mahit’s evolving relationships with both Yskandr and Three Seagrass. The Aliens (the Enemy) and Twenty Cicada (Swarm) bring these questions to a natural and compelling conclusion.
