@@ -13,12 +13,49 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "diary/entries/2026/The King of Thorns.md",
+                "file": "diary/entries/2025/The Temporal Void.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "The King of Thorns"
+              "title": "The Temporal Void"
+            }
+          },
+          {
+            "id": "878b3ff73464055f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "diary/entries/2025/The Dreaming Void.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "The Dreaming Void"
+            }
+          },
+          {
+            "id": "3cc5d85fc0dcced1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "diary/entries/2024/Pandora’s star.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Pandora’s star"
             }
           }
         ]
@@ -96,14 +133,14 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "diary/entries/2026/The Book of Chuck.md",
+                "file": "diary/entries/2025/The Temporal Void.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
               "title": "Backlinks"
@@ -115,6 +152,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "diary/entries/2025/The Temporal Void.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -171,7 +209,23 @@
             "type": "leaf",
             "state": {
               "type": "claudian-view",
-              "state": {},
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1798536626675-dbq7v2o",
+                      "conversationId": null,
+                      "draftModel": "sonnet",
+                      "providerId": "claude"
+                    }
+                  ],
+                  "activeTabId": "tab-1798536626675-dbq7v2o",
+                  "expandedTitleTabIds": [
+                    "tab-1798536626675-dbq7v2o"
+                  ]
+                }
+              },
               "icon": "bot",
               "title": "Claudian"
             }
@@ -197,8 +251,16 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "c7fc10d9f8c37cbe",
+  "active": "0894514fc47026c7",
   "lastOpenFiles": [
+    "diary/authors/Peter F. Hamilton.md",
+    "diary/entries/2026/The Reality Dysfunction.md",
+    "diary/entries/2026/The Neutronium Alchemist.md",
+    "diary/entries/2026/The Naked God.md",
+    "diary/entries/2025/The evolutionary void.md",
+    "diary/entries/2025/The Dreaming Void.md",
+    "diary/entries/2024/Pandora’s star.md",
+    "diary/entries/2024/Judas unchained.md",
     "diary/entries/2024/Prince of thorns.md",
     "diary/entries/2026/The King of Thorns.md",
     "diary/entries/2026/Platform Decay.md",
@@ -213,18 +275,10 @@
     "diary/entries/2026/The Demon Star.md",
     "diary/authors/Jesse Aragon.md",
     "diary/templates/entry.md",
-    "diary/entries/2026/The Naked God.md",
     "diary/series_overview.md",
-    "diary/entries/2026/The Neutronium Alchemist.md",
     "diary/entries/2026/Fool's Errand.md",
     "diary/series/Tawny Man (series).md",
     "diary/series/Realm of the Elderlings.md",
-    "diary/entries/2026/The Reality Dysfunction.md",
-    "conflict-files-obsidian-git.md",
-    "diary/series/Nights Dawn.md",
-    "diary/entries/2026/Network Effect.md",
-    "diary/authors/Steven Erikson.md",
-    "diary/authors/Ann Leckie.md",
     "diary/series",
     "diary/authors",
     "scripts/_link_entries.py",

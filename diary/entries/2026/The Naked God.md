@@ -6,7 +6,7 @@ series_number: 3
 started: 2026-11-09
 finished: 2026-11-26
 tags:
-  - scifi
+  - scifi/space_opera
 rating: 4
 year: 2026
 month: 11

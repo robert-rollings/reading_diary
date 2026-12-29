@@ -7,7 +7,7 @@ started: 2026-10-24
 finished: 2026-11-09
 rating: 3
 tags:
-  - scifi
+  - scifi/space_opera
 year: 2026
 month: 10
 ---

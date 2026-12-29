@@ -701,7 +701,7 @@
       "seriesNumber": 2,
       "rating": 3,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -715,7 +715,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -729,7 +729,7 @@
       "seriesNumber": 1,
       "rating": 4,
       "tags": [
-        "fantasy"
+        "fantasy/grimdark"
       ]
     },
     {
@@ -1073,7 +1073,7 @@
       "seriesNumber": 1,
       "rating": 3,
       "tags": [
-        "scifi",
+        "scifi/space_opera",
         "fantasy"
       ]
     },
@@ -1103,8 +1103,8 @@
       "seriesNumber": 2,
       "rating": 3,
       "tags": [
-        "scifi",
-        "fantasy"
+        "fantasy",
+        "scifi/space_opera"
       ]
     },
     {
@@ -1157,8 +1157,8 @@
       "seriesNumber": 3,
       "rating": 3,
       "tags": [
-        "scifi",
-        "fantasy"
+        "fantasy",
+        "scifi/space_opera"
       ]
     },
     {
@@ -2081,8 +2081,8 @@
       "started": "2026-09-27",
       "finished": "2026-10-12",
       "tags": [
-        "scifi",
-        "horror"
+        "horror",
+        "scifi/space_opera"
       ]
     },
     {
@@ -2116,7 +2116,7 @@
       "started": "2026-10-24",
       "finished": "2026-11-09",
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -2148,7 +2148,7 @@
       "started": "2026-11-09",
       "finished": "2026-11-26",
       "tags": [
-        "scifi"
+        "scifi/space_opera"
       ]
     },
     {
@@ -2207,9 +2207,11 @@
       "month": 12,
       "series": "The Broken Empire",
       "seriesNumber": 2,
+      "rating": 4,
       "started": "2026-12-23",
+      "finished": "2026-12-28",
       "tags": [
-        "fantasy"
+        "fantasy/grimdark"
       ]
     }
   ]
