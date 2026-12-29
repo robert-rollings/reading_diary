@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "diary/entries/2026/The King of Thorns.md",
+                "file": "diary/entries/2026/The Archimedes Engine.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "The King of Thorns"
+              "title": "The Archimedes Engine"
             }
           },
           {
@@ -133,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "diary/entries/2026/The King of Thorns.md",
+                "file": "diary/entries/2026/The Archimedes Engine.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -152,7 +152,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "diary/entries/2026/The King of Thorns.md",
+                "file": "diary/entries/2026/The Archimedes Engine.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -251,6 +251,8 @@
   },
   "active": "c7fc10d9f8c37cbe",
   "lastOpenFiles": [
+    "diary/entries/2026/The King of Thorns.md",
+    "diary/entries/2026/The Archimedes Engine.md",
     "diary/entries/2025/The Temporal Void.md",
     "CLAUDE.md",
     "AGENTS.md",
@@ -263,7 +265,6 @@
     "diary/entries/2024/Pandora’s star.md",
     "diary/entries/2024/Judas unchained.md",
     "diary/entries/2024/Prince of thorns.md",
-    "diary/entries/2026/The King of Thorns.md",
     "diary/entries/2026/Platform Decay.md",
     "diary/entries/2026/The Book of Chuck.md",
     "diary/entries/2026/The Terror.md",
@@ -276,7 +277,6 @@
     "diary/entries/2026/The Demon Star.md",
     "diary/authors/Jesse Aragon.md",
     "diary/templates/entry.md",
-    "diary/series_overview.md",
     "diary/series",
     "diary/authors",
     "scripts/_link_entries.py",

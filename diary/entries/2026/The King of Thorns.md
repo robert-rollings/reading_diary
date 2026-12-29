@@ -7,7 +7,7 @@ series: "[[The Broken Empire]]"
 series_number: 2
 parent_series:
 parent_series_number:
-rating: 4
+rating: 5
 started: 2026-12-23
 finished: 2026-12-28
 tags:
