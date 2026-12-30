@@ -2208,6 +2208,22 @@
       ]
     },
     {
+      "id": "2026/King of Thorns",
+      "title": "King of Thorns",
+      "author": "Mark Lawrence",
+      "path": "entries/2026/King of Thorns.md",
+      "year": 2026,
+      "month": 12,
+      "series": "The Broken Empire",
+      "seriesNumber": 2,
+      "rating": 5,
+      "started": "2026-12-23",
+      "finished": "2026-12-28",
+      "tags": [
+        "fantasy/grimdark"
+      ]
+    },
+    {
       "id": "2026/Platform Decay",
       "title": "Platform Decay",
       "author": "Martha Wells",
@@ -2237,22 +2253,6 @@
         "literary_fiction/family_saga",
         "historical_fiction/american",
         "bookclub"
-      ]
-    },
-    {
-      "id": "2026/The King of Thorns",
-      "title": "The King of Thorns",
-      "author": "Mark Lawrence",
-      "path": "entries/2026/The King of Thorns.md",
-      "year": 2026,
-      "month": 12,
-      "series": "The Broken Empire",
-      "seriesNumber": 2,
-      "rating": 5,
-      "started": "2026-12-23",
-      "finished": "2026-12-28",
-      "tags": [
-        "fantasy/grimdark"
       ]
     }
   ]

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "diary/entries/2026/The Archimedes Engine.md",
+                "file": "diary/entries/2026/King of Thorns.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "The Archimedes Engine"
+              "title": "King of Thorns"
             }
           },
           {
@@ -133,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "diary/entries/2026/The Archimedes Engine.md",
+                "file": "diary/entries/2026/King of Thorns.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -152,7 +152,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "diary/entries/2026/The Archimedes Engine.md",
+                "file": "diary/entries/2026/King of Thorns.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -251,8 +251,20 @@
   },
   "active": "c7fc10d9f8c37cbe",
   "lastOpenFiles": [
-    "diary/entries/2026/The King of Thorns.md",
+    "diary/entries/2026/The Faith of Beasts.md",
+    "diary/entries/2026/The Eye of the Bedlam Bride.md",
+    "diary/entries/2026/The Demon Star.md",
+    "diary/entries/2026/The Dungeon Anarchist's Cookbook.md",
+    "diary/entries/2026/The Crippled God.md",
+    "diary/entries/2026/The Butcher's Masquerade.md",
+    "diary/entries/2026/The Assassin's Apprentice.md",
+    "diary/entries/2026/Ship of Magic.md",
+    "diary/entries/2026/Ship of Destiny.md",
+    "diary/entries/2026/The Terror.md",
+    "diary/entries/2026/The mad ship.md",
     "diary/entries/2026/The Archimedes Engine.md",
+    "diary/series/Exodus.md",
+    "diary/entries/2026/King of Thorns.md",
     "diary/entries/2025/The Temporal Void.md",
     "CLAUDE.md",
     "AGENTS.md",
@@ -265,18 +277,6 @@
     "diary/entries/2024/Pandora’s star.md",
     "diary/entries/2024/Judas unchained.md",
     "diary/entries/2024/Prince of thorns.md",
-    "diary/entries/2026/Platform Decay.md",
-    "diary/entries/2026/The Book of Chuck.md",
-    "diary/entries/2026/The Terror.md",
-    "diary/series/Hyperion Cantos.md",
-    "diary/authors/Latoya Watkins.md",
-    "diary/entries/2026/The Remains of the Day.md",
-    "diary/entries/2026/Fugitive Telemetry.md",
-    "diary/entries/2026/Ancillary Justice.md",
-    "diary/entries/2026/System Collapse.md",
-    "diary/entries/2026/The Demon Star.md",
-    "diary/authors/Jesse Aragon.md",
-    "diary/templates/entry.md",
     "diary/series",
     "diary/authors",
     "scripts/_link_entries.py",
